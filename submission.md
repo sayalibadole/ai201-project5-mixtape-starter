@@ -370,3 +370,20 @@ passes.
   (see the per-issue "side-effect check" notes above); all checks passed.
 - Each fix is a minimal, root-cause-targeted change confined to a single service
   file; no routes, models, or unrelated logic were restructured.
+
+---
+
+## Commit history
+
+Each bug fix is its own conventional commit on the `bugfix/mixtape` branch, on top
+of a pristine starter baseline, with the root-cause docs committed separately:
+
+```
+0f4ffc7 (HEAD -> bugfix/mixtape) docs: add codebase overview and root cause analysis
+2d83eaf fix: return the last song in a playlist
+c53df20 fix: notify the sharer when their song is rated
+1923821 fix: stop search fanning out songs by their tag count
+a432ee9 fix: scope Friends Listening Now to the current day
+30569b0 fix: increment listening streak on consecutive Sundays
+b950c88 (main) chore: initial mixtape starter repo
+```
